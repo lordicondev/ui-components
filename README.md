@@ -5,9 +5,7 @@
     </picture>
 </a>
 
-Lordicon system icons wired into everyday controls: a password field, a menu, a rating, a
-button that shows progress, and more. Every demo makes the same point: an icon is a
-reaction to the state of a control, and wiring it up is mostly markup.
+A collection of interactive UI components powered by Lordicon System icons. Explore practical examples of animated icons in buttons, input fields, navigation menus, rating systems, and more. Each example includes ready-to-use code demonstrating how to connect icon animations to user interactions and component states.
 
 **[See every component live on components.lordicon.com →](https://components.lordicon.com/?utm_source=github&utm_medium=readme&utm_campaign=ui-components&utm_content=intro-link)**
 
